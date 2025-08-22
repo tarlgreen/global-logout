@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Logging Out...</title>
+    <meta http-equiv="refresh" content="0;url=https://experience.elluciancloud.com/logout" />
+  </head>
+  <body>
+    <p>Logging you out of Experience...</p>
+
+    <script>
+      // Step 1: Logout of Experience
+      window.location.href = "https://experience.elluciancloud.com/logout";
+
+      // Step 2: After a delay, redirect to Azure logout
+      setTimeout(function() {
+        window.location.href = "https://login.microsoftonline.com/common/oauth2/v2.0/logout?post_logout_redirect_uri=https://myapps.microsoft.com";
+      }, 3000); // 3 second delay
+    </script>
+  </body>
+</html>
